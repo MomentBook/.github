@@ -8,3 +8,4 @@ A quiet place to capture moments and look back on your journey.
 - **momentbook-api** *(private)* — API server
 - **momentbook-web** *(public)* — Website
 - **momentbook-worker** *(private)* — Internal worker (AI jobs)
+- **momentbook-packages** *(private)* - Util packages (included recap algorithm)
