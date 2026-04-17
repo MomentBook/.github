@@ -9,3 +9,4 @@ A quiet place to capture moments and look back on your journey.
 - **momentbook-web** *(private)* — Website
 - **momentbook-worker** *(private)* — Internal worker (AI jobs)
 - **momentbook-packages** *(private)* - Util packages
+- **momentbook-toss** *(public)* - app in toss repo (for marketing)
