@@ -7,10 +7,8 @@ A quiet place to capture moments and look back on your journey.
 - **momentbook** *(private)* — Mobile app
 - **momentbook-api** *(private)* — API server
 - **momentbook-web** *(private)* — Website
-- **momentbook-packages** *(private)* - Util packages
 - **momentbook-admin** *(public)* - Admin page
-- **momentbook-toss** *(public)* - app in toss repo (for marketing)
-- **momentbook-guide** *(public)* - guide generator
+- **momentbook-infra** *(private)* - Infra (AWS, cloudflare, etc...)
 
 ## Infa Architecture
 
